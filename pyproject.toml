@@ -3,10 +3,10 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "context-redactor"
+name = "contextual-secret-detector"
 version = "0.1.0"
 requires-python = ">=3.10"
-description = "Synthetic training/evaluation bootstrap for a generic context candidate judge"
+description = "Train and evaluate a lightweight model that uses surrounding text to detect secrets in chats, logs, and support tickets"
 
 [tool.pytest.ini_options]
 pythonpath = ["."]

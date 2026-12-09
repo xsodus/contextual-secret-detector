@@ -1,4 +1,4 @@
-from context_redactor.smoke import main
+from contextual_secret_detector.smoke import main
 
 
 def test_smoke(capsys):

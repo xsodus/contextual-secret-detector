@@ -19,13 +19,13 @@ class LinearHead:
 
     def save(self, path: str) -> None:
         with open(path, "x", encoding="utf-8") as handle:
-            json.dump({"version": 1, "model_id": "context-redactor-v0", "weights": self.weights, "bias": self.bias, "threshold": self.threshold}, handle, indent=2)
+            json.dump({"version": 1, "model_id": "contextual-secret-detector-v0", "weights": self.weights, "bias": self.bias, "threshold": self.threshold}, handle, indent=2)
 
     @classmethod
     def load(cls, path: str) -> "LinearHead":
         with open(path, encoding="utf-8") as handle:
             value = json.load(handle)
-        if value.get("version") != 1 or value.get("model_id") != "context-redactor-v0":
+        if value.get("version") != 1 or value.get("model_id") != "contextual-secret-detector-v0":
             raise ValueError("unsupported weights")
         return cls([float(x) for x in value["weights"]], float(value["bias"]), float(value["threshold"]))
 

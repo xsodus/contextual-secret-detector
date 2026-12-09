@@ -1,8 +1,10 @@
-# Context Redactor
+# Contextual Secret Detector
 
-Context Redactor is a small, generic candidate-context judge for logs,
-support tickets, and chat. Candidate discovery and actual redaction remain
-caller responsibilities. No model is released or qualified by this repo.
+Contextual Secret Detector is a small, generic candidate-context judge for
+chats, logs, and support tickets. It trains and evaluates a lightweight model
+that uses surrounding text to detect secrets. Candidate discovery and actual
+redaction remain caller responsibilities. No model is released or qualified by
+this repo.
 
 The training/evaluation path uses an Ollama-compatible embedding endpoint and
 a portable JSON linear binary head. The intended local embedding model is the
@@ -20,7 +22,7 @@ candidate spans separately.
 ## Smoke test
 
 ```sh
-python3 -m context_redactor.smoke
+python3 -m contextual_secret_detector.smoke
 ```
 
 The smoke test injects a deterministic fake embedding transport and is clearly
@@ -29,8 +31,8 @@ labelled fixture-only. It does not report model accuracy or real latency.
 ## Train and evaluate
 
 ```sh
-python3 -m context_redactor.train --data data/candidates.jsonl --out weights/context-redactor-v0.json --embed-model paraphrase-multilingual-MiniLM-L12-v2
-python3 -m context_redactor.evaluate --data data/candidates.jsonl --weights weights/context-redactor-v0.json --embed-model paraphrase-multilingual-MiniLM-L12-v2
+python3 -m contextual_secret_detector.train --data data/candidates.jsonl --out weights/contextual-secret-detector-v0.json --embed-model paraphrase-multilingual-MiniLM-L12-v2
+python3 -m contextual_secret_detector.evaluate --data data/candidates.jsonl --weights weights/contextual-secret-detector-v0.json --embed-model paraphrase-multilingual-MiniLM-L12-v2
 ```
 
 Training is deliberately not run during repository bootstrap. Reports include
