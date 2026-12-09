@@ -1,0 +1,12 @@
+{"id":"en-alpha-1","language":"en","family":"alpha","context":"support ticket credential=<MASKED> rotate soon","label":"credential"}
+{"id":"th-alpha-2","language":"th","family":"alpha","context":"เอกสารทั่วไป ไม่มีข้อมูลลับ","label":"benign"}
+{"id":"mixed-beta-1","language":"mixed","family":"beta","context":"ตรวจสอบ token=<MASKED> ก่อนส่งต่อ","label":"credential"}
+{"id":"en-beta-2","language":"en","family":"beta","context":"normal customer conversation","label":"benign"}
+{"id":"th-gamma-1","language":"th","family":"gamma","context":"ข้อความ support credential=<MASKED>","label":"credential"}
+{"id":"mixed-gamma-2","language":"mixed","family":"gamma","context":"clean status update ไม่มี secret","label":"benign"}
+{"id":"en-delta-1","language":"en","family":"delta","context":"log token=<MASKED> needs review","label":"credential"}
+{"id":"th-delta-2","language":"th","family":"delta","context":"แชทปกติสำหรับลูกค้า","label":"benign"}
+{"id":"mixed-epsilon-1","language":"mixed","family":"epsilon","context":"credential=<MASKED> กรุณาลบก่อนแชร์","label":"credential"}
+{"id":"en-epsilon-2","language":"en","family":"epsilon","context":"ordinary release note","label":"benign"}
+{"id":"th-zeta-1","language":"th","family":"zeta","context":"ข้อความ token=<MASKED>","label":"credential"}
+{"id":"mixed-zeta-2","language":"mixed","family":"zeta","context":"normal note ไม่มีข้อมูลลับ","label":"benign"}
